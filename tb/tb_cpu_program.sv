@@ -25,7 +25,12 @@ module tb_cpu_program;
     //string TEST      = "load_store";
     //string TEST      = "branches";
     //string TEST      = "mul_div";        
-      string TEST      = "r0_nop_halt";        
+    //string TEST      = "r0_nop_halt";
+    //string TEST      = "basic_test";
+    //string TEST      = "bench_sum";
+    //string TEST      = "bench_sort";
+    //string TEST      = "bench_dot";
+    string TEST      = "bench_digits";      
 
     // ------------------------------------------------------------------------------
 
